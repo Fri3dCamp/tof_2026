@@ -8,7 +8,7 @@ Dankzij [EBV Elektronik](https://my.avnet.com/ebv/) en [ST](https://www.st.com/)
 ![Logo EBV](Media/EBV.png)
 
 
-De [VL53l7CH](Datasheets/vl53l7ch.pdf) is een 8x8 multizone sensor met een kijkhoek van graden. Wij hebben deze op een PCB gezet samen met 8 kleine WS2812 LEDs om je meetdata nog beter te kunnen visualizeren!
+De [VL53l7CH](Fri3d_2026_TOF_00/REF/vl53l7ch.pdf) is een 8x8 multizone sensor met een kijkhoek van 60° × 60° (90° diagonaal). Wij hebben deze op een PCB gezet samen met 8 kleine WS2812 LEDs om je meetdata nog beter te kunnen visualizeren!
 
 Meer informatie over Time-of-Flight sensoren kan je terugvinden op [de website van ST](https://www.st.com/en/imaging-and-photonics-solutions/time-of-flight-sensors/documentation.html) of [op Wikipedia](https://nl.wikipedia.org/wiki/Time-of-flightcamera).
 
